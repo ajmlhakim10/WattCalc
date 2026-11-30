@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/background_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About WattCalc"
+            android:textColor="@color/primary_blue"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Monthly Electricity Bill Calculator"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <ImageView
+            android:id="@+id/imageStudent"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_gravity="center"
+            android:src="@drawable/student_photo"
+            android:scaleType="centerCrop"
+            android:contentDescription="Student Profile Photo"
+            android:layout_marginBottom="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/white"
+            android:elevation="4dp"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="DEVELOPER INFORMATION"
+                android:textColor="@color/primary_blue"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:id="@+id/textStudentName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Full Name: MUHAMMAD AJMAL HAKIM BIN MOHD MISRON"
+                android:textColor="@color/text_dark"
+                android:textSize="15sp"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/textStudentId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student ID: 2024659968"
+                android:textColor="@color/text_dark"
+                android:textSize="15sp"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Course: ICT602 - Mobile Technology and Development"
+                android:textColor="@color/text_dark"
+                android:textSize="15sp"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Programme: Bachelor of Information Technology (Hons.)"
+                android:textColor="@color/text_dark"
+                android:textSize="15sp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ABOUT THE APPLICATION"
+            android:textColor="@color/primary_blue"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WattCalc is an Android application that estimates monthly electricity bills using progressive electricity tariff blocks. Users can calculate charges, apply rebates, and manage their saved electricity records using a local SQLite database."
+            android:textColor="@color/text_dark"
+            android:textSize="14sp"
+            android:lineSpacingExtra="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HOW TO USE WATTCALC"
+            android:textColor="@color/primary_blue"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Select a month from January to December.\n\n2. Enter electricity consumption between 1 and 1000 kWh.\n\n3. Adjust the rebate slider between 0% and 5%.\n\n4. Tap CALCULATE BILL to display total charges and final cost after rebate.\n\n5. Tap SAVE RECORD to store the calculation in SQLite.\n\n6. Tap VIEW BILL HISTORY to display saved months and final costs.\n\n7. Tap a saved record to view its complete details.\n\n8. Use EDIT RECORD to update the month, consumption, or rebate. The charges will be recalculated.\n\n9. Use DELETE RECORD to remove a saved bill after confirmation."
+            android:textColor="@color/text_dark"
+            android:textSize="14sp"
+            android:lineSpacingExtra="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="APPLICATION WEBSITE"
+            android:textColor="@color/primary_blue"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/textGithubLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GitHub Repository - Add Link"
+            android:textColor="@color/accent_teal"
+            android:textSize="15sp"
+            android:paddingTop="8dp"
+            android:paddingBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Copyright © 2026 WattCalc. All Rights Reserved."
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/buttonBackAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BACK TO CALCULATOR"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/primary_blue"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
