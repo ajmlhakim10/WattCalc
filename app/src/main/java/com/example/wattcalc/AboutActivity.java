@@ -12,7 +12,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class AboutActivity extends AppCompatActivity {
 
-    private static final String GITHUB_URL = "";
+    private static final String GITHUB_URL = "https://github.com/ajmlhakim10/WattCalc";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
